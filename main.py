@@ -3,7 +3,7 @@ from my_agent.my_agent import agent
 
 set_tracing_disabled(True)
 
-# Define a Python funtion tool
+# Funtion tool
 @function_tool
 def add(a, b):
     return a + b
